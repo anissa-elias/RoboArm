@@ -1,60 +1,59 @@
-Phase,Category,Reference,Part,Qty needed,Pack size,Packs to buy,USD per pack,Line USD,Owned,Price status,Link,Notes
-1,Control,U2,Arduino Mega 2560 R3 (or compatible),1,1,1,22,22.00,yes,rough,,Skip if you already own one
-1,Power,PS1,"24 V bench supply with adjustable current limit, 5 A or more",1,1,1,70,70.00,yes,rough,,Skip if the lab has one. Set a 3 A limit for first tests
-1,Drivers,DRV1-5,"BIGTREETECH TMC2209 V1.3, 5-pack with heatsinks",5,5,1,33,33.00,,estimate,https://www.amazon.com/BIGTREETECH-DIRECT-TMC2209-Stepsticks-Motherboard/dp/B07ZQ3C1XW,"Listing confirmed 5-pack V1.3. Exactly 5 needed, so no spare. Prove UART first"
-1,Motors,M1,"STEPPERONLINE 17HS19-1684S-PG5 NEMA 17, 5.18:1 planetary (J1)",1,1,1,32,32.00,,rough,,Search by part number. Confirm 8 mm output shaft and the gearbox bolt pattern
-1,Sensors,ENC1-5,"AS5600 encoder modules, 10-pack",5,10,1,15,15.00,,estimate,https://www.amazon.com/AS5600-Magnetic-Encoder-Induction-Measurement/dp/B0D3WMK5MT,Listing confirmed 10-pack. 5 V support and magnets NOT confirmed; test first
-1,Safety,SW1,"E-stop, 22 mm latching mushroom, 1 NC",1,1,1,9.99,9.99,,checked,https://www.amazon.com/COMOK-Emergency-Self-Locking-Push-Button-ZB2-BE102C/dp/B07MJPRMRL,
-1,Safety,K1,"24 V 30 A relay, normally open, wired socket",1,1,1,8,8.00,,estimate,https://www.amazon.com/Normally-Automotive-Relay-18AWG-Socket/dp/B0CQFG7WZV,"Listing could not be opened. Confirm the COIL is 24 V, not 12 V"
-1,Safety,D1 (new),"1N4007 diode pack, flyback across K1 coil",1,20,1,6,6.00,,rough,,Not on schematic yet; add it
-1,Safety,F0,"Inline ATO fuse holders with 5-30 A fuses, 5-pack",3,5,1,12,12.00,,estimate,https://www.amazon.com/Inline-Holder-Blade-3-2Ft-Electric/dp/B0B4JTWJDT,Supplies holders and the 10 A fuse only
-1,Safety,F1-F2,"ATO fuses, low-amp assortment including 2 A and 3 A",2,10,1,8,8.00,,rough,,"New: the holder kit starts at 5 A, so F1 and F2 were not covered"
-1,Passives,"C7,C20-25","Electrolytics: 1000 uF 16 V x1, 100 uF 35 V x6",7,1,1,12,12.00,,estimate,https://www.amazon.com/OQATNXUR-Electrolytic-Capacitor-Assortment-1000uf/dp/B0DDCB76H9,Listing could not be opened. Confirm these values are in the kit
-1,Passives,"C1-6,C8",Ceramic capacitor kit including 100 nF,7,1,1,10,10.00,,estimate,https://www.amazon.com/BOJACK-Ceramic-Capacitor-Assortment-Capacitors/dp/B07P8N8BW9,
-1,Passives,"R1-6,R13,R21-26,R31-32","Metal film resistor kit: 1k x9, 10k x6",15,525,1,10,10.00,,estimate,https://www.amazon.com/Elegoo-Values-Resistor-Assortment-Compliant/dp/B072BL2VX1,
-1,Carrier,-,"Double-sided perfboard, 7 x 9 cm, 24 x 30 holes, pack",1,1,1,8,8.00,,rough,,"Replaces the 173 mm long board, which does not fit the base"
-1,Carrier,-,"2-pin screw terminals, 5.08 mm pitch, pack",2,1,1,6,6.00,,rough,,"24 V in, and the feed to the buck module"
-1,Carrier,-,2.54 mm female headers (driver sockets),1,1,1,8,8.00,,estimate,https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z,
-1,Carrier,FAN1,"40 mm 5 V fan, 2-pack",1,2,1,9,9.00,,estimate,https://www.amazon.com/WINSINN-Bearings-Brushless-Cooling-40mm10mm/dp/B08R9JJDYP,Not on schematic yet; give it a real 5 V source
-1,Wiring,-,USB-A to USB-B cable,1,1,1,5,5.00,yes,estimate,https://www.amazon.com/amazonbasics-usb-2-0-cable-male/dp/b00nh11kik,
-1,Wiring,-,"18 AWG silicone wire kit (24 V, motors)",1,1,1,15,15.00,yes,estimate,https://www.amazon.com/CBAZY-Stranded-Flexible-Silicone-Electric/dp/B073RDBW7L,
-1,Wiring,-,22 AWG silicone wire kit (signals),1,1,1,13,13.00,yes,estimate,https://www.amazon.com/CBAZY-Flexible-Silicone-Stranded-Electric/dp/B073RF4YY4,
-1,Bearings,J1,"6813-2RS thin bearing, 65x85x10 mm",2,1,2,10,20.00,,rough,,Sizes are proposed until CAD is frozen
-1,Drive,J1,"GT2 closed belt, 360 mm long, 15 mm wide (360-2GT-15)",1,1,1,10,10.00,,rough,,Exact length matters: the model is built for 360 mm
-1,Drive,J1,"GT2 20-tooth pulley, 8 mm bore, for 15 mm belt",1,1,1,8,8.00,,rough,,Bore must match the gearbox output shaft
-1,Structure,-,"M3/M4/M5 screw, nut and washer assortment",1,1,1,30,30.00,,rough,,
-1,Structure,-,M3/M4 brass heat-set inserts,1,1,1,12,12.00,,rough,,
-1,Structure,Base,"C-clamps or table bolts, set of 2",1,2,1,12,12.00,,rough,,Arm must be fixed down; it can tip when extended
-1,Structure,Base,"M6 x 25 mm bolts and nuts, 4 each (base to mounting plate)",1,1,1,5,5.00,,rough,,New
-1,Printed,-,"PETG filament, 1 kg rolls",2,1,2,20,40.00,yes,rough,,Estimated 1.5-2 kg total
-1,Motors,M7,"MG996R servo, 4-pack (J6 gripper)",1,4,1,22.99,22.99,,checked,https://www.amazon.com/MG996R-Copper-Digital-Helicopter-Control/dp/B0DK1V5ZSM,
-1,Power,U6,"XL4015 5 A buck module, 3-pack (set to 6.0 V)",1,3,1,9.49,9.49,,checked,https://www.amazon.com/HiLetgo-1-25-36V-Converter-Adjustable-Step-down/dp/B00LOG4XC0,
-1,Printed,Gripper,TPU filament or rubber pads for jaws,1,1,1,10,10.00,,rough,,
-1,Printed,Gripper,"4 mm steel rod, 110 mm (gripper guides)",2,2,1,6,6.00,,rough,,New
-2,Motors,M2,"STEPPERONLINE 17HS19-1684S-PG14 NEMA 17, 13.73:1 planetary (J2)",1,1,1,35,35.00,,rough,,Confirm permissible torque is at least 3 N·m
-2,Motors,M3,"STEPPERONLINE 17HS19-1684S-PG5 NEMA 17, 5.18:1 planetary (J3)",1,1,1,32,32.00,,rough,,Same as J1
-2,Motors,M4,"STEPPERONLINE 17HS08-1004S short NEMA 17, 16 N·cm (J4)",1,1,1,11,11.00,,estimate,https://www.amazon.com/STEPPERONLINE-Bipolar-Stepper-22-6oz-Extruder/dp/B00PNEQ79Q,Title confirmed; model number not shown on the listing
-2,Motors,M5,"STEPPERONLINE 11HS12-0674S NEMA 11, 6 N·cm, 31.5 mm long (J5 wrist twist)",1,1,1,15,15.00,,rough,,Short body so it fits the wrist
-2,Control,U1,Raspberry Pi 5 8 GB,1,1,1,95,95.00,yes,rough,,Skip if you already own one
-2,Control,PS2,Official Raspberry Pi 27 W USB-C supply,1,1,1,12,12.00,yes,rough,,
-2,Control,-,Raspberry Pi 5 Active Cooler,1,1,1,10,10.00,yes,rough,,New: needed in a closed base
-2,Control,-,"microSD card, 64 GB (Ubuntu 24.04, ROS 2)",1,1,1,12,12.00,yes,rough,,New
-2,Wiring,-,JST-XH connector kit with crimper-free pre-crimped leads,1,1,1,15,15.00,yes,rough,,New: per-joint harness connectors
-2,Wiring,J6,GX12 6-pin connector pair (tool plug at the wrist),1,1,1,10,10.00,,rough,,New: lets tools be swapped
-2,Wiring,-,Heat shrink and braided sleeve,1,1,1,12,12.00,yes,rough,,New
-3,Bearings,J5,"6803 bearing, 17x26x5 mm",2,1,2,3,6.00,,rough,,
-3,Bearings,J2,"6806 thin bearing, 30x42x7 mm",2,1,2,4,8.00,,rough,,
-3,Bearings,J3,"6804 thin bearing, 20x32x7 mm",2,1,2,4,8.00,,rough,,
-3,Bearings,J4,"6802 bearing, 15x24x5 mm",2,1,2,3,6.00,,rough,,
-3,Drive,J2,"GT2 closed belt, 280 mm long, 15 mm wide (280-2GT-15)",1,1,1,10,10.00,,rough,,Exact length matters: the model is built for 280 mm
-3,Drive,J3,"GT2 closed belt, 380 mm long, 15 mm wide (380-2GT-15)",1,1,1,10,10.00,,rough,,Exact length matters: the model is built for 380 mm
-3,Drive,J4,"GT2 closed belt, 160 mm long, 6 mm wide",1,1,1,4,4.00,,rough,,Exact length matters
-3,Drive,J4,"GT2 closed belt, 300 mm long, 6 mm wide",1,1,1,4,4.00,,rough,,Exact length matters
-3,Drive,J5,"GT2 closed belt, 180 mm long, 6 mm wide",1,1,1,4,4.00,,rough,,Exact length matters
-3,Drive,J2,"GT2 20-tooth pulley, 8 mm bore, for 15 mm belt",1,1,1,8,8.00,,rough,,Large pulley is printed
-3,Drive,J3,"GT2 16-tooth pulley, 8 mm bore, for 15 mm belt",1,1,1,8,8.00,,rough,,Large 80T pulley is printed
-3,Drive,J3,GT2 idler for 15 mm belt,1,1,1,2,2.00,,rough,,Tensions the long belt
-3,Drive,J4,"GT2 16-tooth pulley, 5 mm bore, for 6 mm belt",1,1,1,3.5,3.50,,rough,,Motor pulley
-3,Drive,J4,"625 bearing, 5 x 16 x 5 mm (compound pulley), with M5 bolt",2,2,1,3.50,3.50,,rough,,The 60T and 16T compound pulley is printed
-3,Drive,J5,"GT2 16-tooth pulley, 5 mm bore, for 6 mm belt",1,1,1,3,3.00,,rough,,Large pulley is printed
-3,Drive,J2,"Extension springs for counterbalance, assortment",1,1,1,12,12.00,,rough,,Choose rate after weighing the real arm
+Item,Status,Category,Reference,Part,Used in,Qty needed,Pack size,Packs to buy,USD per pack,Line USD,Price status,Link,Notes
+1,buy,Motors,"M1, M3","STEPPERONLINE 17HS19-1684S-PG5 NEMA 17, 5.18:1 planetary","J1, J3",2,1,2,32,64.00,rough,https://www.omc-stepperonline.com/nema-17-stepper-motor-bipolar-l-48mm-w-gear-ratio-5-1-planetary-gearbox-17hs19-1684s-pg5,"Datasheet: ratio 57/11, 8 mm D shaft, 4 x M3 on a 28 mm circle, 22 mm pilot. Order with the other motors"
+2,buy,Motors,M2,"STEPPERONLINE 17HS19-1684S-PG14 NEMA 17, 13.73:1 planetary",J2,1,1,1,35,35.00,rough,,"Datasheet: 3 N·m permissible torque, same flange and shaft as the PG5"
+3,buy,Motors,M4,"STEPPERONLINE 17HS08-1004S short NEMA 17, 16 N·cm",J4,1,1,1,11,11.00,estimate,https://www.amazon.com/STEPPERONLINE-Bipolar-Stepper-22-6oz-Extruder/dp/B00PNEQ79Q,Short body to keep the forearm light. 5 mm shaft
+4,buy,Motors,M5,"STEPPERONLINE 11HS12-0674S NEMA 11, 6 N·cm, 31.5 mm long",J5,1,1,1,15,15.00,rough,,Fits inside the wrist. Face screws are M2.5
+5,buy,Motors,M7,"MG996R servo, 4-pack",J6,1,4,1,22.99,22.99,checked,https://www.amazon.com/MG996R-Copper-Digital-Helicopter-Control/dp/B0DK1V5ZSM,Opens and closes the gripper. 3 spares
+6,buy,Drivers,DRV1-5,"BIGTREETECH TMC2209 V1.3, 5-pack with heatsinks","J1, J2, J3, J4, J5",5,5,1,33,33.00,estimate,https://www.amazon.com/BIGTREETECH-DIRECT-TMC2209-Stepsticks-Motherboard/dp/B07ZQ3C1XW,"One per stepper, no spare. Prove UART on one first"
+7,buy,Sensors,ENC1-5,"AS5600 encoder modules, 10-pack","J1, J2, J3, J4, J5",5,10,1,15,15.00,estimate,https://www.amazon.com/AS5600-Magnetic-Encoder-Induction-Measurement/dp/B0D3WMK5MT,Confirm 5 V operation. 5 spares
+8,buy,Sensors,-,"Diametric magnets, 6 x 2.5 mm","J1, J2, J3, J4, J5",5,10,1,8,8.00,rough,,Only if the AS5600 pack has no magnets. Must be diametrically magnetised. CAD pockets are 6.2 x 2.5 mm
+9,buy,Bearings,-,"6813-2RS thin bearing, 65 x 85 x 10 mm",J1,2,1,2,10,20.00,rough,,Turntable bearings
+10,buy,Bearings,-,"6806-2RS thin bearing, 30 x 42 x 7 mm",J2,2,1,2,4,8.00,rough,,
+11,buy,Bearings,-,"6804-2RS thin bearing, 20 x 32 x 7 mm",J3,2,1,2,4,8.00,rough,,
+12,buy,Bearings,-,"6802-2RS bearing, 15 x 24 x 5 mm",J4,2,1,2,3,6.00,rough,,
+13,buy,Bearings,-,"625-2RS bearing, 5 x 16 x 5 mm",J4,2,2,1,3.5,3.50,rough,,"For the printed compound pulley, on an M5 bolt from the screw kit"
+14,buy,Bearings,-,"6803-2RS bearing, 17 x 26 x 5 mm",J5,2,1,2,3,6.00,rough,,
+15,buy,Belts,-,"GT2 closed belt, 360 mm, 15 mm wide (360-2GT-15)",J1,1,1,1,10,10.00,rough,,Exact length: the CAD is built for 360 mm
+16,buy,Belts,-,"GT2 closed belt, 280 mm, 15 mm wide (280-2GT-15)",J2,1,1,1,10,10.00,rough,,Exact length: the CAD is built for 280 mm
+17,buy,Belts,-,"GT2 closed belt, 380 mm, 15 mm wide (380-2GT-15)",J3,1,1,1,10,10.00,rough,,Exact length: the CAD is built for 380 mm
+18,buy,Belts,-,"GT2 closed belt, 160 mm, 6 mm wide",J4,1,1,1,4,4.00,rough,,Stage 1. Exact length
+19,buy,Belts,-,"GT2 closed belt, 300 mm, 6 mm wide",J4,1,1,1,4,4.00,rough,,Stage 2. Exact length
+20,buy,Belts,-,"GT2 closed belt, 180 mm, 6 mm wide",J5,1,1,1,4,4.00,rough,,Exact length
+21,buy,Pulleys,-,"GT2 20-tooth pulley, 8 mm bore, for 15 mm belt","J1, J2",2,1,2,8,16.00,rough,,On the gearbox shafts. Large pulleys are printed
+22,buy,Pulleys,-,"GT2 16-tooth pulley, 8 mm bore, for 15 mm belt",J3,1,1,1,8,8.00,rough,,"May not be made with an 8 mm bore. If not found, use a 20-tooth pulley and update j3_elbow.py"
+23,buy,Pulleys,-,"GT2 16-tooth pulley, 5 mm bore, for 6 mm belt","J4, J5",2,1,2,3.5,7.00,rough,,Motor pulleys. Large pulleys are printed
+24,buy,Mechanics,-,"Extension springs for counterbalance, assortment",J2,1,1,1,12,12.00,rough,,Choose the rate after weighing the real arm
+25,buy,Mechanics,-,"4 mm steel rod, 110 mm (gripper guides)",J6,2,2,1,6,6.00,rough,,
+26,buy,Mechanics,-,TPU filament or rubber pads for jaws,J6,1,1,1,10,10.00,rough,,
+27,buy,Wiring,J6,GX12 6-pin connector pair (tool plug),"J5, J6",1,1,1,10,10.00,rough,,"Tool plug on the J5 flange, so tools can be swapped"
+28,check lab,Power,U6,"XL4015 5 A buck module, 3-pack (set to 6.0 V)","J6, base",1,3,1,9.49,9.49,checked,https://www.amazon.com/HiLetgo-1-25-36V-Converter-Adjustable-Step-down/dp/B00LOG4XC0,Powers the gripper servo. Set to 6.0 V before connecting
+29,check lab,Safety,SW1,"E-stop, 22 mm latching mushroom, 1 NC",Base,1,1,1,9.99,9.99,checked,https://www.amazon.com/COMOK-Emergency-Self-Locking-Push-Button-ZB2-BE102C/dp/B07MJPRMRL,"Check whether an enclosure is included; if not, add a 22 mm button box"
+30,check lab,Safety,K1,"24 V 30 A relay, normally open, wired socket",Base,1,1,1,8,8.00,estimate,https://www.amazon.com/Normally-Automotive-Relay-18AWG-Socket/dp/B0CQFG7WZV,"The COIL must be 24 V, not 12 V. The E-stop switches the coil; the contacts carry motor power"
+31,check lab,Safety,D1,"1N4007 diode, flyback across the K1 coil",Base,1,20,1,6,6.00,rough,,
+32,check lab,Safety,F0,"Inline ATO fuse holders with 5-30 A fuses, 5-pack",Base,3,5,1,12,12.00,estimate,https://www.amazon.com/Inline-Holder-Blade-3-2Ft-Electric/dp/B0B4JTWJDT,"Holders for F0-F2, and the 10 A main fuse"
+33,check lab,Safety,F1-F2,"ATO fuses, low-amp assortment including 2 A and 3 A",Base,2,10,1,8,8.00,rough,,
+34,lab,Carrier,-,"Double-sided perfboard, 7 x 9 cm, 24 x 30 holes",Base,1,1,1,8,8.00,rough,,Driver carrier board
+35,lab,Carrier,-,"2-pin screw terminals, 5.08 mm pitch",Base,2,1,1,6,6.00,rough,,"24 V in, and the feed to the buck module"
+36,lab,Carrier,-,2.54 mm female headers (driver sockets),Base,1,1,1,8,8.00,estimate,https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z,
+37,lab,Carrier,-,2.54 mm male headers and Dupont jumper wires,Base,1,1,1,8,8.00,rough,,Carrier board TO MEGA plug to the Mega pins
+38,lab,Passives,"C7, C20-24","Electrolytics: 1000 uF 16 V x1, 100 uF 35 V x5",Base,6,1,1,12,12.00,estimate,https://www.amazon.com/OQATNXUR-Electrolytic-Capacitor-Assortment-1000uf/dp/B0DDCB76H9,
+39,lab,Passives,"C1-5, C8","Ceramic capacitors, 100 nF",Base,6,1,1,10,10.00,estimate,https://www.amazon.com/BOJACK-Ceramic-Capacitor-Assortment-Capacitors/dp/B07P8N8BW9,
+40,lab,Passives,"R1-5, R13, R21-25, R31-32","Metal film resistors: 1k x8, 10k x5",Base,13,525,1,10,10.00,estimate,https://www.amazon.com/Elegoo-Values-Resistor-Assortment-Compliant/dp/B072BL2VX1,
+41,lab,Carrier,FAN1,40 mm 5 V fan,Base,1,2,1,9,9.00,estimate,https://www.amazon.com/WINSINN-Bearings-Brushless-Cooling-40mm10mm/dp/B08R9JJDYP,Powered from the carrier FAN terminal (Mega 5 V)
+42,lab,Structure,-,"M3/M4/M5 screw, nut and washer assortment",All,1,1,1,30,30.00,rough,,Gearbox flanges are M3
+43,lab,Structure,-,M2.5 screw assortment,"J5, base, encoders",1,1,1,8,8.00,rough,,"NEMA 11 face, and self-tapping into the Pi, Mega, carrier and AS5600 mounting holes"
+44,lab,Structure,-,M3/M4 brass heat-set inserts,All,1,1,1,12,12.00,rough,,
+45,lab,Structure,-,"M6 x 25 mm bolts and nuts, 4 each",Base,4,1,1,5,5.00,rough,,Base to mounting plate
+46,lab,Structure,-,"C-clamps or table bolts, set of 2",Base,2,2,1,12,12.00,rough,,"The arm can tip when extended, so always fix it down"
+47,owned,Control,U2,Arduino Mega 2560 R3,Base,1,1,1,22,22.00,rough,,
+48,owned,Control,U1,Raspberry Pi 5 8 GB,Base,1,1,1,95,95.00,rough,,
+49,owned,Control,PS2,Official Raspberry Pi 27 W USB-C supply,Base,1,1,1,12,12.00,rough,,
+50,owned,Control,-,Raspberry Pi 5 Active Cooler,Base,1,1,1,10,10.00,rough,,Needed in the closed base
+51,owned,Control,-,"microSD card, 64 GB (Ubuntu 24.04, ROS 2)",Base,1,1,1,12,12.00,rough,,
+52,owned,Power,PS1,"24 V bench supply with adjustable current limit, 5 A or more",Base,1,1,1,70,70.00,rough,,Set a 3 A limit for first tests
+53,owned,Wiring,-,USB-A to USB-B cable,Base,1,1,1,5,5.00,estimate,https://www.amazon.com/amazonbasics-usb-2-0-cable-male/dp/b00nh11kik,Pi to Mega
+54,owned,Wiring,-,"18 AWG silicone wire kit (24 V, motors)",All,1,1,1,15,15.00,estimate,https://www.amazon.com/CBAZY-Stranded-Flexible-Silicone-Electric/dp/B073RDBW7L,
+55,owned,Wiring,-,22 AWG silicone wire kit (signals),All,1,1,1,13,13.00,estimate,https://www.amazon.com/CBAZY-Flexible-Silicone-Stranded-Electric/dp/B073RF4YY4,
+56,owned,Wiring,-,"JST-XH connector kit, pre-crimped leads",All,1,1,1,15,15.00,rough,,Per-joint harness connectors
+57,owned,Wiring,-,Heat shrink and braided sleeve,All,1,1,1,12,12.00,rough,,
+58,owned,Printed,-,"Filament, PLA and PETG",All,2,1,2,20,40.00,rough,,About 1.5-2 kg total. PETG for everything except the base

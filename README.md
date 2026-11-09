@@ -39,7 +39,7 @@ Details: [docs/architecture.md](docs/architecture.md).
 | Folder | Contents |
 |---|---|
 | [hardware/electronics/](hardware/electronics/) | KiCad schematic (every pin shown), generator script, connection checker, PDF |
-| [hardware/bom/](hardware/bom/) | Phased bill of materials |
+| [hardware/bom/](hardware/bom/) | Bill of materials: what to buy, what is in the lab, and which joint each part is for |
 | [hardware/mechanical/](hardware/mechanical/) | Joint sizing; CAD and print settings to come |
 | [firmware/](firmware/) | Arduino Mega firmware (open) |
 | [software/](software/) | ROS 2 packages, simulation, tools (open) |
@@ -47,7 +47,7 @@ Details: [docs/architecture.md](docs/architecture.md).
 
 ## Cost
 
-Complete arm: about **$535** left to buy before tax and shipping, not counting about $321 of parts already owned. Most of this is still a rough estimate; see [hardware/bom/](hardware/bom/).
+Complete arm: about **$366** left to buy before tax and shipping (about $420 if the lab is missing the power and safety parts). Parts already owned or in the lab are not counted. Most prices are estimates; see [hardware/bom/](hardware/bom/).
 
 ## Roadmap
 
